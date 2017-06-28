@@ -2,7 +2,7 @@ Welcome to the openvrexamples wiki!
 
 # Considerations
 * The project is a full VS solution developed on Windows 8.1 and Visual Studio 2012
-* It's recommended to add the following environment variables: OPEN_VR_HOME, OPEN_VR_HOME, GLM_HOME, SOIL_HOME. Check the included VS property sheet and project C/C++ include properties to get the correct paths that should be defined
+* It's recommended to add the following environment variables: OPEN_VR_HOME, GLM_HOME, SOIL_HOME. Check the included VS property sheet and project C/C++ include properties to get the correct paths that should be defined
 * The default compiling/linking configuration should be Release. Debug configuration was not tested and there should be some undefined properties for this case.
 * When FIXES.#1 happen the application may remain executing as a zombie process and we won't be able to launch it again. In this case it's recommended to use ProcessExplorer to find the process (Find > "Pruebas OpenVR") and manually kill it.
 
